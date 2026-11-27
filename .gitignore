@@ -46,3 +46,38 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# ==========================================
+# Tambahan Android Gradle, Signing & Lokal
+# ==========================================
+.gradle/
+local.properties
+*.jks
+*.keystore
+key.properties
+
+# ==========================================
+# Tambahan Windows OS
+# ==========================================
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Tambahan iOS / macOS Pods
+# ==========================================
+**/ios/Pods/
+**/macos/Pods/
+
+# ==========================================
+# Tambahan Keamanan (API Keys, Firebase & DB Lokal)
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+*.db
+*.sqlite
